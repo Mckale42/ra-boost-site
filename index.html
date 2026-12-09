@@ -50,10 +50,10 @@ section{padding:clamp(4.5rem,10vw,8rem) 0;position:relative}
 /* header */
 header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
 header.solid{background:#0a0a0bea;backdrop-filter:blur(14px);border-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:1rem}
+.nav{display:flex;align-items:center;justify-content:space-between;height:94px;gap:1rem}
 .brand{display:flex;align-items:center;gap:.7rem}
-.brand img{width:50px;height:50px}
-.brand span{font-family:var(--display);font-weight:700;font-size:1.35rem;letter-spacing:.06em;line-height:1}
+.brand img{width:74px;height:74px;filter:drop-shadow(0 0 14px #e3202a66)}
+.brand span{font-family:var(--display);font-weight:700;font-size:1.6rem;letter-spacing:.06em;line-height:1}
 .brand small{display:block;font-family:var(--body);font-size:.6rem;letter-spacing:.3em;color:var(--muted);font-weight:600;margin-top:.25rem}
 .links{display:flex;gap:2rem;font-family:var(--display);font-weight:600;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
 .links a{color:#d8d5d0;transition:color .2s}.links a:hover{color:var(--amber)}
@@ -88,12 +88,23 @@ header.solid{background:#0a0a0bea;backdrop-filter:blur(14px);border-color:var(--
 .tag.t1{top:4%;right:4%}.tag.t2{bottom:12%;left:0}.tag.t3{bottom:2%;right:10%}
 .tag.t2 i{background:var(--amber);box-shadow:0 0 10px var(--amber)}.tag.t3 i{background:var(--blue);box-shadow:0 0 10px var(--blue)}
 
-/* ticker */
-.ticker{border-block:1px solid var(--line);overflow:hidden;background:var(--bg2)}
-.ticker-track{display:flex;width:max-content;animation:tick 34s linear infinite}
-.ticker span{display:flex;align-items:center;gap:2.6rem;padding:1.05rem 1.3rem;font-family:var(--display);font-weight:600;font-size:1.05rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:#cfcbc5}
-.ticker span::after{content:"";width:9px;height:9px;background:var(--red);transform:rotate(45deg)}
-@keyframes tick{to{transform:translateX(-50%)}}
+/* LED spec meter */
+.meter{padding:0;border-block:1px solid var(--line);background:linear-gradient(180deg,#111113,#0c0c0e)}
+.meter .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.mcell{padding:1.7rem 1.4rem 1.6rem;border-left:1px solid var(--line)}
+.mcell:first-child{border-left:0;padding-left:0}
+.mcell small{display:block;font-family:var(--display);font-weight:600;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.mcell b{display:block;font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,3vw,2.6rem);line-height:1;margin-top:.5rem}
+.mcell b em{font-style:normal;font-size:.55em;color:var(--muted);margin-left:.1em}
+.segs{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin-top:1rem}
+.segs i{height:12px;border-radius:2px;background:#ffffff10;transition:background .15s,box-shadow .15s}
+.segs i.on{background:var(--c);box-shadow:0 0 10px var(--c)}
+/* hero lockup */
+.lockup{display:flex;align-items:center;gap:1.1rem}
+.lockup img{width:110px;height:110px;filter:drop-shadow(0 0 30px #e3202a88) drop-shadow(0 10px 20px #000);animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{50%{filter:drop-shadow(0 0 46px #e3202acc) drop-shadow(0 10px 20px #000)}}
+.lockup b{display:block;font-family:var(--display);font-weight:700;font-size:2.6rem;letter-spacing:.06em;line-height:1}
+.lockup small{display:block;font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);margin-top:.4rem}
 
 /* finder */
 .finder{background:var(--bg2)}
@@ -270,7 +281,7 @@ select option{background:#111}
 textarea{min-height:110px;resize:vertical}
 footer{border-top:1px solid var(--line);padding:2rem 0 2.4rem;color:var(--muted);font-size:.85rem}
 footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
-footer .brand img{width:36px;height:36px}
+footer .brand img{width:60px;height:60px}
 
 /* mobile bar */
 .mbar{display:none}
@@ -287,7 +298,9 @@ footer .brand img{width:36px;height:36px}
   .dots{display:flex}
 }
 @media (max-width:640px){
-  .nav{height:66px}.brand img{width:42px;height:42px}.brand span{font-size:1.15rem}
+  .nav{height:76px}.brand img{width:58px;height:58px}.brand span{font-size:1.3rem}
+  .meter .wrap{grid-template-columns:1fr 1fr}.mcell{padding:1.3rem 1rem 1.2rem;border-top:1px solid var(--line)}.mcell:nth-child(odd){border-left:0;padding-left:0}.mcell:nth-child(-n+2){border-top:0}.mcell:last-child{grid-column:1/-1;padding-left:0}
+  .lockup img{width:86px;height:86px}.lockup b{font-size:2rem}
   .hero{padding-top:78px;min-height:auto}
   .hero h1{font-size:clamp(2.7rem,13.5vw,4rem);margin:.9rem 0 1rem}
   .hero p.lead{font-size:1rem}
@@ -321,7 +334,7 @@ footer .brand img{width:36px;height:36px}
 
 <header id="hdr">
   <div class="wrap nav">
-    <a href="#top" class="brand" aria-label="RA Boost home"><img src="img/ra-logo.png" alt="" width="50" height="50"><span>RA BOOST<small>BY REFERENCE AUDIO</small></span></a>
+    <a href="#top" class="brand" aria-label="RA Boost home"><img src="img/ra-logo.png" alt="" width="74" height="74"><span>RA BOOST<small>BY REFERENCE AUDIO</small></span></a>
     <nav class="links" aria-label="Main">
       <a href="#finder">Engine finder</a>
       <a href="#range">Range</a>
@@ -338,17 +351,12 @@ footer .brand img{width:36px;height:36px}
   <div class="grid-bg"></div>
   <div class="wrap">
     <div>
-      <span class="label">Heavy duty jump starters</span>
+      <div class="lockup"><img src="img/ra-logo.png" alt="RA Boost by Reference Audio" width="110" height="110"><div><b>RA BOOST</b><small>Heavy duty jump starters</small></div></div>
       <h1>Boost dead<br>batteries<br><span class="red">in seconds<span class="bolt">.</span></span></h1>
       <p class="lead">No second car. No jumper cables. No waiting for help. Clip on, wait for <b>12V READY</b>, and start. Then charge your phone or laptop off the same unit.</p>
       <div class="btns">
         <a href="#finder" class="btn btn-red">Will it start my car? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a href="#range" class="btn btn-line">See the range</a>
-      </div>
-      <div class="stats">
-        <div class="stat"><b data-count="3000">3000</b><small>Amps peak</small></div>
-        <div class="stat"><b><span data-count="16">16</span>L</b><small>Petrol engines</small></div>
-        <div class="stat"><b><span data-count="100">100</span>W</b><small>USB-C fast charge</small></div>
       </div>
     </div>
     <div class="hero-art">
@@ -364,10 +372,15 @@ footer .brand img{width:36px;height:36px}
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div class="ticker-track">
-  <span>Up to 3000A peak</span><span>12V &amp; 24V</span><span>100W USB-C PD</span><span>Reverse polarity alert</span><span>Force start</span><span>LED work light</span><span>Power bank</span>
-  <span>Up to 3000A peak</span><span>12V &amp; 24V</span><span>100W USB-C PD</span><span>Reverse polarity alert</span><span>Force start</span><span>LED work light</span><span>Power bank</span>
-</div></div>
+<section class="meter" aria-label="Key specs">
+  <div class="wrap">
+    <div class="mcell"><small>Peak current</small><b>3000<em>A</em></b><div class="segs" data-l="12"></div></div>
+    <div class="mcell"><small>Petrol engines</small><b>16<em>L</em></b><div class="segs" data-l="11"></div></div>
+    <div class="mcell"><small>Starts per charge</small><b>60</b><div class="segs" data-l="9"></div></div>
+    <div class="mcell"><small>USB-C PD</small><b>100<em>W</em></b><div class="segs" data-l="8"></div></div>
+    <div class="mcell"><small>Systems</small><b>12<em>V</em> / 24<em>V</em></b><div class="segs" data-l="12"></div></div>
+  </div>
+</section>
 
 <section class="finder" id="finder">
   <div class="wrap">
@@ -627,7 +640,7 @@ footer .brand img{width:36px;height:36px}
 
 <footer>
   <div class="wrap">
-    <a href="#top" class="brand"><img src="img/ra-logo.png" alt="" width="36" height="36"><span style="font-size:1rem">RA BOOST</span></a>
+    <a href="#top" class="brand"><img src="img/ra-logo.png" alt="" width="60" height="60"><span style="font-size:1.25rem">RA BOOST</span></a>
     <span>© <span id="yr"></span> Reference Audio · 29 Golden Drive, Benoni</span>
   </div>
 </footer>
@@ -655,6 +668,11 @@ $$(".reveal").forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)el.clas
 $$("[data-count]").forEach(el=>{const t=+el.dataset.count;let s=null;
   const f=ts=>{s??=ts;const p=Math.min(1,(ts-s)/1400);el.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};
   el.textContent="0";setTimeout(()=>requestAnimationFrame(f),400)});
+
+/* LED spec meter */
+$$(".segs").forEach(el=>{const n=+el.dataset.l;el.innerHTML=Array.from({length:12},(_,k)=>`<i style="--c:${k<6?"#22c55e":k<9?"#ffb400":"#ff3b3b"}"></i>`).join("");
+  const segIO=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;segIO.disconnect();
+    [...el.children].forEach((i,k)=>{if(k<n)setTimeout(()=>i.classList.add("on"),250+k*70)})},{threshold:.4});segIO.observe(el)});
 
 /* engine finder */
 const M=[
