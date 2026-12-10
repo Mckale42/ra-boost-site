@@ -405,7 +405,7 @@ footer .brand img{width:60px;height:60px}
   <div class="wrap">
     <div class="mcell"><small>Peak current</small><b>3000<em>A</em></b><div class="segs" data-l="12"></div></div>
     <div class="mcell"><small>Petrol engines</small><b>16<em>L</em></b><div class="segs" data-l="11"></div></div>
-    <div class="mcell"><small>Starts per charge</small><b>60</b><div class="segs" data-l="9"></div></div>
+    <div class="mcell"><small>Starts per charge</small><b>40–60</b><div class="segs" data-l="9"></div></div>
     <div class="mcell"><small>USB-C PD</small><b>100<em>W</em></b><div class="segs" data-l="8"></div></div>
     <div class="mcell"><small>Systems</small><b>12<em>V</em> / 24<em>V</em></b><div class="segs" data-l="12"></div></div>
   </div>
@@ -459,7 +459,7 @@ footer .brand img{width:60px;height:60px}
         <h3>RB-1500</h3>
         <div class="peak"><b>1500A</b><span>Rated peak</span></div>
         <div class="price" data-price="RB-1500" hidden></div>
-        <div class="mini"><div><b>11.0L</b><small>Petrol</small></div><div><b>6.6L</b><small>Diesel</small></div><div><b>50</b><small>Starts</small></div></div>
+        <div class="mini"><div><b>11.0L</b><small>Petrol</small></div><div><b>6.6L</b><small>Diesel</small></div><div><b>40–60</b><small>Starts</small></div></div>
         <ul><li>Cars, hatchbacks, SUVs and most bakkies</li><li>Smart display with battery % and output watts</li><li>Doubles as a power bank</li></ul>
         <a href="#contact" class="btn btn-line" data-model="RB-1500">Enquire</a>
       </article>
@@ -469,7 +469,7 @@ footer .brand img{width:60px;height:60px}
         <h3>RB-3000</h3>
         <div class="peak"><b>3000A</b><span>Rated peak</span></div>
         <div class="price" data-price="RB-3000" hidden></div>
-        <div class="mini"><div><b>16.0L</b><small>Petrol</small></div><div><b>12L</b><small>Diesel</small></div><div><b>60</b><small>Starts</small></div></div>
+        <div class="mini"><div><b>16.0L</b><small>Petrol</small></div><div><b>12L</b><small>Diesel</small></div><div><b>40–60</b><small>Starts</small></div></div>
         <ul><li>Big diesels, V8s, 4x4s and boats</li><li>100W USB-C PD in and out, 12V DC socket</li><li>Twin LED work lights with amber warning mode</li></ul>
         <a href="#contact" class="btn btn-red" data-model="RB-3000">Enquire</a>
       </article>
@@ -613,7 +613,7 @@ footer .brand img{width:60px;height:60px}
           <tr><th>Petrol engines</th><td><b>Up to 11.0L</b></td><td><b>Up to 16.0L</b></td><td><span class="tbc">Ask us</span></td></tr>
           <tr><th>Diesel engines</th><td><b>Up to 6.6L</b></td><td><b>Up to 12L</b></td><td><span class="tbc">Ask us</span></td></tr>
           <tr id="priceRow" hidden><th>Price</th><td data-pcell="RB-1500"></td><td data-pcell="RB-3000"></td><td data-pcell="RB 12/24"></td></tr>
-          <tr><th>Starts per charge</th><td>Up to 50</td><td>Up to 60</td><td><span class="tbc">Ask us</span></td></tr>
+          <tr><th>Starts per charge</th><td>40–60</td><td>40–60</td><td>40–60</td></tr>
           <tr><th>Battery system</th><td>12V</td><td>12V</td><td><b>12V and 24V</b> (selectable)</td></tr>
           <tr class="grp"><th colspan="4">Display &amp; safety</th></tr>
           <tr><th>Display</th><td>Battery %, output watts, status lights</td><td>Battery %, output watts, status lights</td><td>4-step charge LEDs, status lights</td></tr>
@@ -755,7 +755,7 @@ function render(){
   else{
     const fit=M.slice(0,2).find(m=>m[st.fuel]>=st.l);
     if(fit){pick=fit;const head=Math.round((1-st.l/fit[st.fuel])*100);
-      txt=`Rated for ${st.fuel} engines up to ${fit[st.fuel].toFixed(1)}L. That's ${head}% headroom on a ${st.l.toFixed(1)}L engine, with up to ${fit.starts} starts per charge.`;
+      txt=`Rated for ${st.fuel} engines up to ${fit[st.fuel].toFixed(1)}L. That's ${head}% headroom on a ${st.l.toFixed(1)}L engine, with 40–60 starts per charge.`;
       if(fit.id==="RB-1500"&&head<20){txt+=" Cold winters or an old battery? Step up to the RB-3000."}}
     else{pick=M[2];k="Talk to us";txt=`A ${st.l.toFixed(1)}L ${st.fuel} engine is beyond the RB-3000's printed rating. Call us and we'll set you up with the right heavy duty unit.`}
   }
