@@ -167,6 +167,12 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .dots{display:none;justify-content:center;gap:.5rem;margin-top:1rem}
 .dots i{width:8px;height:8px;border-radius:99px;background:#ffffff30;transition:.3s}
 .dots i.on{width:26px;background:var(--red)}
+.dots button{background:none;border:0;padding:10px 4px;cursor:pointer;display:grid;place-items:center}
+.rnav{display:none;justify-content:center;align-items:center;gap:.8rem;margin-top:.9rem}
+.rnav .arr{width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:#ffffff0a;color:#fff;display:grid;place-items:center;cursor:pointer;transition:opacity .2s,background .2s}
+.rnav .arr:disabled{opacity:.3;cursor:default}
+.rnav .arr svg{width:18px;height:18px}
+.rnav .dots{margin:0}
 
 /* display */
 .disp{background:radial-gradient(70% 60% at 30% 40%,#1a0b0c,#0a0a0b 70%)}
@@ -303,10 +309,17 @@ footer .brand img{width:60px;height:60px}
   .hero-art{order:-1;max-width:640px;width:100%;margin:0 auto}
   .safe-grid,.steps{grid-template-columns:1fr 1fr}
   .power-grid{grid-template-columns:1fr}
-  .models{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;margin:0 calc(var(--pad)*-1);padding:0 var(--pad) .5rem;scrollbar-width:none}
+  .models{position:relative;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.9rem;margin:0 calc(var(--pad)*-1);padding:.3rem var(--pad) .6rem;scroll-padding:0 var(--pad);scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
   .models::-webkit-scrollbar{display:none}
-  .model{flex:0 0 min(84%,380px);scroll-snap-align:center}
-  .dots{display:flex}
+  .model{flex:0 0 min(82%,360px);scroll-snap-align:center;scroll-snap-stop:always;padding:1.2rem}
+  .models .model.reveal{opacity:1;transform:none;transition:none}
+  .model img{height:150px;margin:.6rem 0}
+  .model h3{font-size:1.9rem}
+  .peak{margin:.1rem 0 .8rem}.peak b{font-size:2.6rem}
+  .mini{margin-bottom:.9rem}.mini div{padding:.5rem .55rem}.mini b{font-size:1.02rem;white-space:nowrap}.mini small{font-size:.62rem}
+  .model ul{font-size:.86rem;margin-bottom:1.1rem;gap:.35rem}
+  .dots{display:flex;align-items:center}
+  .rnav{display:flex}
 }
 @media (max-width:640px){
   .nav{height:76px}.brand img{width:58px;height:58px}.brand span{font-size:1.3rem}
@@ -324,7 +337,9 @@ footer .brand img{width:60px;height:60px}
   .safe-grid{grid-template-columns:1fr 1fr;gap:.7rem}.safe{padding:1.1rem}.safe h3{font-size:1.1rem}.safe p{font-size:.82rem}.safe svg{width:32px;height:32px}
   .steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--pad)*-1);padding:0 var(--pad) .5rem;scrollbar-width:none}
   .steps::-webkit-scrollbar{display:none}
-  .step{flex:0 0 78%;scroll-snap-align:center}
+  .step{flex:0 0 78%;scroll-snap-align:center;scroll-snap-stop:always}
+  .steps .step.reveal{opacity:1;transform:none;transition:none}
+  .steps{overscroll-behavior-x:contain;gap:.8rem}
   .port-list{grid-template-columns:1fr 1fr}
   .spec-switch{display:flex}
   table thead{display:none}
@@ -468,7 +483,11 @@ footer .brand img{width:60px;height:60px}
         <a href="#contact" class="btn btn-line" data-model="RB 12/24">Enquire</a>
       </article>
     </div>
-    <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
+    <div class="rnav" aria-label="Browse models">
+      <button class="arr" id="rPrev" aria-label="Previous model" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <div class="dots" id="dots"><button aria-label="RB-1500"><i class="on"></i></button><button aria-label="RB-3000"><i></i></button><button aria-label="RB 12/24"><i></i></button></div>
+      <button class="arr" id="rNext" aria-label="Next model"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
   </div>
 </section>
 
@@ -749,10 +768,14 @@ function render(){
 render();
 
 /* range dots (mobile) */
-const models=$("#models"),dots=$$("#dots i");
-models.addEventListener("scroll",()=>{const cards=$$(".model");const c=models.scrollLeft+models.clientWidth/2;
-  let i=0,b=1e9;cards.forEach((el,k)=>{const d=Math.abs(el.offsetLeft+el.offsetWidth/2-c);if(d<b){b=d;i=k}});
-  dots.forEach((d,k)=>d.classList.toggle("on",k===i))},{passive:true});
+const models=$("#models"),dots=$$("#dots i"),cardsR=$$(".model"),rPrev=$("#rPrev"),rNext=$("#rNext");
+let rIdx=0;
+const setR=i=>{rIdx=i;dots.forEach((d,k)=>d.classList.toggle("on",k===i));rPrev.disabled=i===0;rNext.disabled=i===cardsR.length-1};
+const goR=i=>{const el=cardsR[Math.max(0,Math.min(cardsR.length-1,i))];models.scrollTo({left:el.offsetLeft-(models.clientWidth-el.offsetWidth)/2,behavior:"smooth"})};
+const ioR=new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio>.6)setR(cardsR.indexOf(e.target))}),{root:models,threshold:[.6]});
+cardsR.forEach(c=>ioR.observe(c));
+$$("#dots button").forEach((b,k)=>b.addEventListener("click",()=>goR(k)));
+rPrev.addEventListener("click",()=>goR(rIdx-1));rNext.addEventListener("click",()=>goR(rIdx+1));
 $$("[data-model]").forEach(a=>a.addEventListener("click",()=>{$("#mSel").value=a.dataset.model}));
 
 /* smart display */
