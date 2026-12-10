@@ -52,7 +52,7 @@ header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border
 header.solid{background:#0a0a0bea;backdrop-filter:blur(14px);border-color:var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:94px;gap:1rem}
 .brand{display:flex;align-items:center;gap:.7rem}
-.brand img{width:74px;height:74px;filter:drop-shadow(0 0 14px #e3202a66)}
+.brand img{width:74px;height:74px;object-fit:contain;filter:drop-shadow(0 0 14px #e3202a66)}
 .brand span{font-family:var(--display);font-weight:700;font-size:1.6rem;letter-spacing:.06em;line-height:1}
 .brand small{display:block;font-family:var(--body);font-size:.6rem;letter-spacing:.3em;color:var(--muted);font-weight:600;margin-top:.25rem}
 .links{display:flex;gap:2rem;font-family:var(--display);font-weight:600;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
@@ -101,7 +101,7 @@ header.solid{background:#0a0a0bea;backdrop-filter:blur(14px);border-color:var(--
 .segs i.on{background:var(--c);box-shadow:0 0 10px var(--c)}
 /* hero lockup */
 .lockup{display:flex;align-items:center;gap:1.1rem}
-.lockup img{width:110px;height:110px;filter:drop-shadow(0 0 30px #e3202a88) drop-shadow(0 10px 20px #000);animation:pulse 3.2s ease-in-out infinite}
+.lockup img{width:110px;height:110px;object-fit:contain;filter:drop-shadow(0 0 30px #e3202a88) drop-shadow(0 10px 20px #000);animation:pulse 3.2s ease-in-out infinite}
 @keyframes pulse{50%{filter:drop-shadow(0 0 46px #e3202acc) drop-shadow(0 10px 20px #000)}}
 .lockup b{display:block;font-family:var(--display);font-weight:700;font-size:2.6rem;letter-spacing:.06em;line-height:1}
 .lockup small{display:block;font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);margin-top:.4rem}
@@ -362,7 +362,7 @@ footer .brand img{width:60px;height:60px}
 
 <header id="hdr">
   <div class="wrap nav">
-    <a href="#top" class="brand" aria-label="RA Boost home"><img src="img/ra-logo.png" alt="" width="74" height="74"><span>RA BOOST<small>BY REFERENCE AUDIO</small></span></a>
+    <a href="#top" class="brand" aria-label="RA Boost home"><img src="img/ra-logo.webp" alt="" width="74" height="74"><span>RA BOOST<small>BY REFERENCE AUDIO</small></span></a>
     <nav class="links" aria-label="Main">
       <a href="#finder">Engine finder</a>
       <a href="#range">Range</a>
@@ -379,7 +379,7 @@ footer .brand img{width:60px;height:60px}
   <div class="grid-bg"></div>
   <div class="wrap">
     <div>
-      <div class="lockup"><img src="img/ra-logo.png" alt="RA Boost by Reference Audio" width="110" height="110"><div><b>RA BOOST</b><small>Heavy duty jump starters</small></div></div>
+      <div class="lockup"><img src="img/ra-logo.webp" alt="RA Boost by Reference Audio" width="110" height="110"><div><b>RA BOOST</b><small>Heavy duty jump starters</small></div></div>
       <h1>Boost dead<br>batteries<br><span class="red">in seconds<span class="bolt">.</span></span></h1>
       <p class="lead">No second car. No jumper cables. No waiting for help. Clip on, wait for <b>12V READY</b>, and start. Then charge your phone or laptop off the same unit.</p>
       <div class="btns">
@@ -677,7 +677,7 @@ footer .brand img{width:60px;height:60px}
 
 <footer>
   <div class="wrap">
-    <a href="#top" class="brand"><img src="img/ra-logo.png" alt="" width="60" height="60"><span style="font-size:1.25rem">RA BOOST</span></a>
+    <a href="#top" class="brand"><img src="img/ra-logo.webp" alt="" width="60" height="60"><span style="font-size:1.25rem">RA BOOST</span></a>
     <span>© <span id="yr"></span> Reference Audio · 29 Golden Drive, Benoni</span>
   </div>
 </footer>
