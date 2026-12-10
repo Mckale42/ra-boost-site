@@ -150,7 +150,8 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .model .top{display:flex;justify-content:space-between;align-items:center}
 .model .chip{font-family:var(--display);font-weight:600;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;padding:.35rem .7rem;border-radius:99px;border:1px solid var(--line2);color:#d7d3ce}
 .model .chip.hot{background:var(--red);border-color:var(--red);color:#fff}
-.model img{height:210px;width:100%;object-fit:contain;margin:1rem 0;filter:drop-shadow(0 24px 30px #000);transition:transform .5s}
+.model img{width:100%;height:auto;aspect-ratio:1100/746;object-fit:contain;object-position:center;margin:1rem 0;filter:drop-shadow(0 24px 30px #000);transition:transform .5s}
+.model img.u{box-sizing:border-box;padding:0 4.5%}
 .model:hover img{transform:scale(1.04) rotate(-1deg)}
 .model h3{font-size:2.3rem}
 .peak{display:flex;align-items:baseline;gap:.4rem;font-family:var(--display);font-weight:700;margin:.3rem 0 1rem}
@@ -313,7 +314,7 @@ footer .brand img{width:60px;height:60px}
   .models::-webkit-scrollbar{display:none}
   .model{flex:0 0 min(82%,360px);scroll-snap-align:center;scroll-snap-stop:always;padding:1.2rem}
   .models .model.reveal{opacity:1;transform:none;transition:none}
-  .model img{height:150px;margin:.6rem 0}
+  .model img{margin:.6rem 0}
   .model h3{font-size:1.9rem}
   .peak{margin:.1rem 0 .8rem}.peak b{font-size:2.6rem}
   .mini{margin-bottom:.9rem}.mini div{padding:.5rem .55rem}.mini b{font-size:1.02rem;white-space:nowrap}.mini small{font-size:.62rem}
@@ -454,7 +455,7 @@ footer .brand img{width:60px;height:60px}
     <div class="models" id="models">
       <article class="model reveal">
         <div class="top"><span class="chip">Everyday</span><span class="chip">12V</span></div>
-        <img src="img/rb-display-74.webp" alt="RA Boost RB-1500 jump starter showing 74% battery" loading="lazy">
+        <img class="u" src="img/rb-display-74.webp" alt="RA Boost RB-1500 jump starter showing 74% battery" loading="lazy">
         <h3>RB-1500</h3>
         <div class="peak"><b>1500A</b><span>Rated peak</span></div>
         <div class="price" data-price="RB-1500" hidden></div>
@@ -464,7 +465,7 @@ footer .brand img{width:60px;height:60px}
       </article>
       <article class="model reveal d1">
         <div class="top"><span class="chip hot">Most power</span><span class="chip">12V</span></div>
-        <img src="img/rb3000-front.webp" alt="RA Boost RB-3000 jump starter" loading="lazy">
+        <img class="u" src="img/rb3000-front.webp" alt="RA Boost RB-3000 jump starter" loading="lazy">
         <h3>RB-3000</h3>
         <div class="peak"><b>3000A</b><span>Rated peak</span></div>
         <div class="price" data-price="RB-3000" hidden></div>
@@ -474,7 +475,7 @@ footer .brand img{width:60px;height:60px}
       </article>
       <article class="model orange reveal d2">
         <div class="top"><span class="chip">Fleet &amp; truck</span><span class="chip">12V / 24V</span></div>
-        <img src="img/rb1224-front.webp" alt="RA Boost RB 12/24 heavy duty jump starter with heavy clamps" loading="lazy">
+        <img src="img/rb1224-clean.webp" alt="RA Boost RB 12/24 heavy duty jump starter with heavy clamps" loading="lazy">
         <h3>RB 12/24</h3>
         <div class="peak"><b>12V+24V</b><span>Voltage select</span></div>
         <div class="price" data-price="RB 12/24" hidden></div>
@@ -735,7 +736,7 @@ $$(".segs").forEach(el=>{const n=+el.dataset.l;el.innerHTML=Array.from({length:1
 const M=[
   {id:"RB-1500",img:"img/rb-display-74.webp",petrol:11,diesel:6.6,starts:50,v:[12]},
   {id:"RB-3000",img:"img/rb3000-front.webp",petrol:16,diesel:12,starts:60,v:[12]},
-  {id:"RB 12/24",img:"img/rb1224-front.webp",v:[12,24]}
+  {id:"RB 12/24",img:"img/rb1224-clean.webp",v:[12,24]}
 ];
 const st={fuel:"petrol",volts:12,l:2};
 function seg(id,key,cast=x=>x){$$(`#${id} button`).forEach(b=>b.addEventListener("click",()=>{
