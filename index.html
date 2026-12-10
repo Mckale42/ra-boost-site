@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="img/favicon.png">
 <meta property="og:title" content="RA Boost | Boost dead batteries in seconds">
 <meta property="og:description" content="Heavy duty jump starters by Reference Audio. Up to 3000A peak. 12V and 24V.">
-<meta property="og:image" content="img/rb3000-display.webp">
+<meta property="og:image" content="img/rb3000-front.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -76,8 +76,8 @@ header.solid{background:#0a0a0bea;backdrop-filter:blur(14px);border-color:var(--
 .stat{border:1px solid var(--line2);border-radius:14px;padding:.9rem 1rem;background:#ffffff06}
 .stat b{display:block;font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2rem);line-height:1}
 .stat small{color:var(--muted);font-size:.74rem;letter-spacing:.06em}
-.hero-art{position:relative;aspect-ratio:1.25/1}
-.hero-art img.main{position:absolute;inset:6% 0 auto 4%;width:94%;filter:drop-shadow(0 40px 60px #000) drop-shadow(0 0 50px #e3202a33);animation:float 6s ease-in-out infinite}
+.hero-art{position:relative;aspect-ratio:1.5/1}
+.hero-art img.main{position:absolute;inset:16% 0 auto 3%;width:94%;filter:drop-shadow(0 40px 60px #000) drop-shadow(0 0 50px #e3202a33);animation:float 6s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-12px)}}
 .arc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .arc path{fill:none;stroke:var(--amber);stroke-width:2;stroke-linecap:round;filter:drop-shadow(0 0 6px var(--amber));stroke-dasharray:6 300;animation:zap 2.6s linear infinite}
@@ -85,7 +85,7 @@ header.solid{background:#0a0a0bea;backdrop-filter:blur(14px);border-color:var(--
 @keyframes zap{from{stroke-dashoffset:306}to{stroke-dashoffset:0}}
 .tag{position:absolute;display:flex;align-items:center;gap:.5rem;padding:.5rem .8rem;border-radius:99px;background:#0a0a0bd9;border:1px solid var(--line2);backdrop-filter:blur(8px);font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .tag i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
-.tag.t1{top:4%;right:4%}.tag.t2{bottom:12%;left:0}.tag.t3{bottom:2%;right:10%}
+.tag.t1{top:0;right:4%}.tag.t2{bottom:0;left:2%}.tag.t3{bottom:0;right:4%}
 .tag.t2 i{background:var(--amber);box-shadow:0 0 10px var(--amber)}.tag.t3 i{background:var(--blue);box-shadow:0 0 10px var(--blue)}
 
 /* LED spec meter */
@@ -331,7 +331,7 @@ footer .brand img{width:60px;height:60px}
   .hero .btns .btn{flex:1}
   .stats{gap:.5rem;margin-top:1.8rem}.stat{padding:.75rem .7rem}.stat small{font-size:.66rem}
   .tag{font-size:.66rem;padding:.4rem .6rem}
-  .tag.t2{bottom:6%}
+  .tag.t2{bottom:0}
   .pick{grid-template-columns:96px 1fr;gap:.9rem;padding:1rem}
   .bar{grid-template-columns:72px 1fr 56px;font-size:.78rem}
   .safe-grid{grid-template-columns:1fr 1fr;gap:.7rem}.safe{padding:1.1rem}.safe h3{font-size:1.1rem}.safe p{font-size:.82rem}.safe svg{width:32px;height:32px}
@@ -392,7 +392,7 @@ footer .brand img{width:60px;height:60px}
         <path d="M60 120 C 140 40, 260 70, 300 30 S 470 60, 560 20"/>
         <path d="M40 380 C 160 430, 260 360, 340 420 S 500 400, 590 360"/>
       </svg>
-      <img class="main" src="img/rb3000-display.webp" alt="RA Boost RB-3000 jump starter with smart display and clamps" fetchpriority="high">
+      <img class="main" src="img/rb3000-front.webp" alt="RA Boost RB-3000 jump starter with smart display" fetchpriority="high">
       <span class="tag t1"><i></i>12V Ready</span>
       <span class="tag t2"><i></i>Force start</span>
       <span class="tag t3"><i></i>100W PD in / out</span>
@@ -464,7 +464,7 @@ footer .brand img{width:60px;height:60px}
       </article>
       <article class="model reveal d1">
         <div class="top"><span class="chip hot">Most power</span><span class="chip">12V</span></div>
-        <img src="img/rb3000-display.webp" alt="RA Boost RB-3000 jump starter with clamps" loading="lazy">
+        <img src="img/rb3000-front.webp" alt="RA Boost RB-3000 jump starter" loading="lazy">
         <h3>RB-3000</h3>
         <div class="peak"><b>3000A</b><span>Rated peak</span></div>
         <div class="price" data-price="RB-3000" hidden></div>
@@ -734,7 +734,7 @@ $$(".segs").forEach(el=>{const n=+el.dataset.l;el.innerHTML=Array.from({length:1
 /* engine finder */
 const M=[
   {id:"RB-1500",img:"img/rb-display-74.webp",petrol:11,diesel:6.6,starts:50,v:[12]},
-  {id:"RB-3000",img:"img/rb3000-display.webp",petrol:16,diesel:12,starts:60,v:[12]},
+  {id:"RB-3000",img:"img/rb3000-front.webp",petrol:16,diesel:12,starts:60,v:[12]},
   {id:"RB 12/24",img:"img/rb1224-front.webp",v:[12,24]}
 ];
 const st={fuel:"petrol",volts:12,l:2};
