@@ -262,11 +262,11 @@ tbody tr:hover{background:#ffffff05}
 /* box */
 .box-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
 .box-img{border-radius:24px;overflow:hidden;background:#fff}
-.box-list{list-style:none;display:grid;gap:.7rem;counter-reset:b}
-.box-list li{display:flex;align-items:center;gap:1rem;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:14px;background:var(--panel);counter-increment:b}
-.box-list li::before{content:counter(b,decimal-leading-zero);font-family:var(--display);font-weight:700;color:var(--red2);font-size:1.1rem}
-.box-list b{font-family:var(--display);font-size:1.15rem;display:block;line-height:1.1}
-.box-list small{color:var(--muted);font-size:.82rem}
+.box-list{list-style:none;display:grid;gap:.8rem;counter-reset:b}
+.box-list li{display:flex;align-items:center;gap:1.2rem;padding:1.15rem 1.3rem;border:1px solid var(--line);border-radius:14px;background:var(--panel);counter-increment:b}
+.box-list li::before{content:counter(b,decimal-leading-zero);font-family:var(--display);font-weight:700;color:var(--red2);font-size:clamp(1.4rem,2.2vw,1.8rem);min-width:2.2ch}
+.box-list b{font-family:var(--display);font-size:clamp(1.45rem,2.4vw,2rem);display:block;line-height:1.05;letter-spacing:.01em}
+.box-list small{color:var(--muted);font-size:clamp(.88rem,1.1vw,1rem);display:block;margin-top:.3rem}
 
 /* contact */
 .contact{background:linear-gradient(180deg,var(--bg),#160809)}
@@ -638,11 +638,11 @@ footer .brand img{width:60px;height:60px}
       <span class="label">What's in the box</span>
       <h2 style="font-size:clamp(2.4rem,5.4vw,4.2rem);margin:1rem 0 1.6rem">Ready for <span class="red">the boot</span></h2>
       <ul class="box-list">
-        <li><div><b>RA Boost jump starter</b><small>RB-1500 or RB-3000</small></div></li>
-        <li><div><b>Smart clamps</b><small>Plug in with an EC5 connector</small></div></li>
-        <li><div><b>RA Boost carry case</b><small>Hard shell, zip closed</small></div></li>
-        <li><div><b>2 × USB-C cables</b><small>For charging and power bank use</small></div></li>
-        <li><div><b>User manual</b><small>Read before first use</small></div></li>
+        <li><div><b>RA Boost Jump Starter</b><small>RB-1500 or RB-3000</small></div></li>
+        <li><div><b>Smart Clamps</b><small>Plug in with an EC5 connector</small></div></li>
+        <li><div><b>RA Boost Carry Case</b><small>Hard shell, zip closed</small></div></li>
+        <li><div><b>2 × USB-C Cables</b><small>For charging and power bank use</small></div></li>
+        <li><div><b>User Manual</b><small>Read before first use</small></div></li>
       </ul>
     </div>
   </div>
