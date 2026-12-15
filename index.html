@@ -50,17 +50,27 @@ section{padding:clamp(4.5rem,10vw,8rem) 0;position:relative}
 /* header */
 header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
 header.solid{background:#0a0a0bea;backdrop-filter:blur(14px);border-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:112px;gap:1rem}
+.nav{display:flex;align-items:center;justify-content:space-between;height:184px;gap:1rem;transition:height .35s}
+header.solid .nav{height:96px}
 .brand{display:flex;align-items:center;gap:.7rem}
 .brand img{width:96px;height:96px;object-fit:contain;filter:drop-shadow(0 0 14px #e3202a66)}
 .brand span{font-family:var(--display);font-weight:700;font-size:1.6rem;letter-spacing:.06em;line-height:1}
 .brand small{display:block;font-family:var(--body);font-size:.6rem;letter-spacing:.3em;color:var(--muted);font-weight:600;margin-top:.25rem}
+/* header lockup: full size at top, compact once scrolled */
+.brand.lock{gap:1.1rem}
+.brand.lock img{width:150px;height:150px;filter:drop-shadow(0 0 30px #e3202a88) drop-shadow(0 10px 20px #000);animation:pulse 3.2s ease-in-out infinite;transition:width .35s,height .35s}
+.brand.lock span{font-size:2.6rem;transition:font-size .35s}
+.brand.lock em{display:block;font-style:normal;font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);margin-top:.45rem}
+.brand.lock small{font-size:.62rem;margin-top:.35rem}
+header.solid .brand.lock img{width:76px;height:76px}
+header.solid .brand.lock span{font-size:1.5rem}
+header.solid .brand.lock em{font-size:.6rem;margin-top:.3rem}
 .links{display:flex;gap:2rem;font-family:var(--display);font-weight:600;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
 .links a{color:#d8d5d0;transition:color .2s}.links a:hover{color:var(--amber)}
 .nav .btn{padding:.75rem 1.15rem;font-size:.8rem}
 
 /* hero */
-.hero{min-height:100svh;display:flex;align-items:center;padding:130px 0 3rem;overflow:hidden;isolation:isolate}
+.hero{min-height:100svh;display:flex;align-items:center;padding:204px 0 3rem;overflow:hidden;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
   radial-gradient(60% 55% at 72% 48%,#e3202a40,#0000 70%),
   radial-gradient(40% 40% at 85% 85%,#ffb40018,#0000 70%),
@@ -99,9 +109,6 @@ header.solid{background:#0a0a0bea;backdrop-filter:blur(14px);border-color:var(--
 .segs{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin-top:1rem}
 .segs i{height:12px;border-radius:2px;background:#ffffff10;transition:background .15s,box-shadow .15s}
 .segs i.on{background:var(--c);box-shadow:0 0 10px var(--c)}
-/* hero lockup */
-.lockup{display:flex;align-items:center;gap:1.1rem}
-.lockup img{width:150px;height:150px;object-fit:contain;filter:drop-shadow(0 0 30px #e3202a88) drop-shadow(0 10px 20px #000);animation:pulse 3.2s ease-in-out infinite}
 @keyframes pulse{50%{filter:drop-shadow(0 0 46px #e3202acc) drop-shadow(0 10px 20px #000)}}
 .lockup b{display:block;font-family:var(--display);font-weight:700;font-size:2.6rem;letter-spacing:.06em;line-height:1}
 .lockup small{display:block;font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);margin-top:.4rem}
@@ -325,9 +332,10 @@ footer .brand img{width:84px;height:84px}
 }
 @media (max-width:640px){
   .nav{height:88px}.brand img{width:74px;height:74px}.brand span{font-size:1.3rem}
+  .nav{height:136px}header.solid .nav{height:80px}.brand.lock{gap:.8rem}.brand.lock img{width:112px;height:112px}.brand.lock span{font-size:clamp(1.6rem,8.6vw,2rem);white-space:nowrap}.brand.lock em{font-size:clamp(.55rem,2.9vw,.66rem);letter-spacing:.16em}.brand.lock small{font-size:clamp(.46rem,2.4vw,.52rem);letter-spacing:.22em}
+  header.solid .brand.lock img{width:62px;height:62px}header.solid .brand.lock span{font-size:1.3rem}header.solid .brand.lock em{font-size:.5rem}
   .meter .wrap{grid-template-columns:1fr 1fr}.mcell{padding:1.3rem 1rem 1.2rem;border-top:1px solid var(--line)}.mcell:nth-child(odd){border-left:0;padding-left:0}.mcell:nth-child(-n+2){border-top:0}.mcell:last-child{grid-column:1/-1;padding-left:0}
-  .lockup img{width:112px;height:112px}.lockup b{font-size:2rem}
-  .hero{padding-top:92px;min-height:auto}
+  .hero{padding-top:146px;min-height:auto}
   .hero h1{font-size:clamp(2.7rem,13.5vw,4rem);margin:.9rem 0 1rem}
   .hero p.lead{font-size:1rem}
   .hero .btns .btn{flex:1}
@@ -364,7 +372,7 @@ footer .brand img{width:84px;height:84px}
 
 <header id="hdr">
   <div class="wrap nav">
-    <a href="#top" class="brand" aria-label="RA Boost home"><img src="img/ra-logo.webp" alt="" width="74" height="74"><span>RA BOOST<small>BY REFERENCE AUDIO</small></span></a>
+    <a href="#top" class="brand lock" aria-label="RA Boost home"><img src="img/ra-logo.webp" alt="RA Boost by Reference Audio" width="150" height="150"><span>RA BOOST<em>Heavy duty jump starters</em><small>BY REFERENCE AUDIO</small></span></a>
     <nav class="links" aria-label="Main">
       <a href="#finder">Engine finder</a>
       <a href="#range">Range</a>
@@ -381,7 +389,6 @@ footer .brand img{width:84px;height:84px}
   <div class="grid-bg"></div>
   <div class="wrap">
     <div>
-      <div class="lockup"><img src="img/ra-logo.webp" alt="RA Boost by Reference Audio" width="110" height="110"><div><b>RA BOOST</b><small>Heavy duty jump starters</small></div></div>
       <h1>Boost dead<br>batteries<br><span class="red">in seconds<span class="bolt">.</span></span></h1>
       <p class="lead">No second car. No jumper cables. No waiting for help. Clip on, wait for <b>12V READY</b>, and start. Then charge your phone or laptop off the same unit.</p>
       <div class="btns">
