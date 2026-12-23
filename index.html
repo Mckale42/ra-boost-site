@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>RA Boost Heavy Duty Jump Starters South Africa | Reference Audio</title>
-<meta name="description" content="RA Boost heavy duty jump starters by Reference Audio, South Africa. Up to 3000A peak, petrol up to 16L, 12V and 24V models, 100W USB-C fast charging.">
+<meta name="description" content="RA Boost heavy duty jump starters by Reference Audio, South Africa. Up to 10000A peak, petrol up to 16L, 12V and 24V models, 100W USB-C fast charging.">
 <meta name="theme-color" content="#0a0a0b">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/favicon.png">
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="en_ZA">
 <meta property="og:url" content="https://ra-boost-site.vercel.app/">
 <meta property="og:title" content="RA Boost | Heavy duty jump starters">
-<meta property="og:description" content="Boost dead batteries in seconds. Up to 3000A peak, 12V and 24V models, by Reference Audio.">
+<meta property="og:description" content="Boost dead batteries in seconds. Up to 10000A peak, 12V and 24V models, by Reference Audio.">
 <meta property="og:image" content="https://ra-boost-site.vercel.app/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -185,6 +185,26 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .model .mbtns{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
 .model .mbtns .btn{margin:0;padding:1rem .6rem}
 .model[data-m]{cursor:pointer}
+.gal{position:relative;margin:1rem 0}
+.gtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border-radius:12px}
+.gtrack::-webkit-scrollbar{display:none}
+.gtrack figure{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;margin:0;position:relative;display:grid;place-items:center}
+.model .gal img{margin:0}
+.gtrack figcaption{position:absolute;left:.4rem;bottom:.2rem;font-family:var(--display);font-weight:600;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:#d7d3ce;background:#0009;border:1px solid var(--line2);border-radius:99px;padding:.22rem .6rem}
+.gbox>div{width:100%;aspect-ratio:1100/746;display:flex;flex-direction:column;justify-content:center;padding:0 8%;box-sizing:border-box}
+.gbox figcaption{display:none}
+.model .gal img[src$="rb-inbox.webp"]{border-radius:10px;filter:none;box-sizing:border-box;width:94%}
+.model .gbox ul{margin:.7rem 0 0;gap:.4rem;font-size:.95rem;color:#ecebe8}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:99px;border:1px solid var(--line2);background:#000a;color:#fff;font-size:1.4rem;line-height:1;display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .25s;z-index:2}
+.gprev{left:.2rem}.gnext{right:.2rem}
+.model:hover .gnav,.gnav:focus-visible{opacity:1}
+.gnav[disabled]{opacity:0!important;pointer-events:none}
+.gdots{display:flex;justify-content:center;gap:.35rem;margin-top:.4rem}
+.gdots button{width:22px;height:18px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.gdots button::after{content:"";width:6px;height:6px;border-radius:99px;background:#ffffff38;transition:.25s}
+.gdots button.on::after{width:18px;background:var(--red)}
+.orange .gdots button.on::after{background:#ff8a00}
+@media (hover:none){.gnav{opacity:.85}}
 /* product pop-up */
 #pm{border:0;padding:0;background:none;color:var(--text);width:min(760px,calc(100vw - 2rem));max-width:none;max-height:calc(100dvh - 2rem);margin:auto;overflow:visible}
 #pm::backdrop{background:#000b;backdrop-filter:blur(6px)}
@@ -425,7 +445,7 @@ footer .brand img{width:84px;height:84px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ra-boost-site.vercel.app/#org","name":"Reference Audio","url":"https://ra-boost-site.vercel.app/","logo":"https://ra-boost-site.vercel.app/img/ra-logo.webp","email":"sales@referenceaudio.co.za","telephone":"+27 10 615 7765","address":{"@type":"PostalAddress","streetAddress":"29 Golden Drive","addressLocality":"Benoni","addressRegion":"Gauteng","addressCountry":"ZA"}},{"@type":"WebSite","@id":"https://ra-boost-site.vercel.app/#site","url":"https://ra-boost-site.vercel.app/","name":"RA Boost","publisher":{"@id":"https://ra-boost-site.vercel.app/#org"},"inLanguage":"en-ZA"},{"@type":"Product","name":"RA Boost RB-1500 Jump Starter","sku":"RB-1500","image":"https://ra-boost-site.vercel.app/img/rb-display-74.webp","description":"1500A peak jump starter for petrol engines up to 11.0L and diesels up to 6.6L, with a smart display, 100W USB-C PD and LED work lights.","brand":{"@type":"Brand","name":"RA Boost"},"manufacturer":{"@id":"https://ra-boost-site.vercel.app/#org"},"category":"Car jump starters"},{"@type":"Product","name":"RA Boost RB-3000 Jump Starter","sku":"RB-3000","image":"https://ra-boost-site.vercel.app/img/rb3000-front.webp","description":"3000A peak jump starter for petrol engines up to 16.0L and diesels up to 12L, with a smart display, 100W USB-C PD and twin LED work lights.","brand":{"@type":"Brand","name":"RA Boost"},"manufacturer":{"@id":"https://ra-boost-site.vercel.app/#org"},"category":"Car jump starters"},{"@type":"Product","name":"RA Boost RB 12/24 Jump Starter","sku":"RB 12/24","image":"https://ra-boost-site.vercel.app/img/rb1224-clean.webp","description":"Heavy duty 12V and 24V selectable jump starter for trucks, buses, tractors and plant machinery, with heavy duty clamps and force start.","brand":{"@type":"Brand","name":"RA Boost"},"manufacturer":{"@id":"https://ra-boost-site.vercel.app/#org"},"category":"Car jump starters"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ra-boost-site.vercel.app/#org","name":"Reference Audio","url":"https://ra-boost-site.vercel.app/","logo":"https://ra-boost-site.vercel.app/img/ra-logo.webp","email":"sales@referenceaudio.co.za","telephone":"+27 10 615 7765","address":{"@type":"PostalAddress","streetAddress":"29 Golden Drive","addressLocality":"Benoni","addressRegion":"Gauteng","addressCountry":"ZA"}},{"@type":"WebSite","@id":"https://ra-boost-site.vercel.app/#site","url":"https://ra-boost-site.vercel.app/","name":"RA Boost","publisher":{"@id":"https://ra-boost-site.vercel.app/#org"},"inLanguage":"en-ZA"},{"@type":"Product","name":"RA Boost RB-1500 Jump Starter","sku":"RB-1500","image":"https://ra-boost-site.vercel.app/img/rb-display-74.webp","description":"1500A peak jump starter for petrol engines up to 11.0L and diesels up to 6.6L, with a smart display, 100W USB-C PD and LED work lights.","brand":{"@type":"Brand","name":"RA Boost"},"manufacturer":{"@id":"https://ra-boost-site.vercel.app/#org"},"category":"Car jump starters"},{"@type":"Product","name":"RA Boost RB-3000 Jump Starter","sku":"RB-3000","image":"https://ra-boost-site.vercel.app/img/rb3000-front.webp","description":"3000A peak jump starter for petrol engines up to 16.0L and diesels up to 12L, with a smart display, 100W USB-C PD and twin LED work lights.","brand":{"@type":"Brand","name":"RA Boost"},"manufacturer":{"@id":"https://ra-boost-site.vercel.app/#org"},"category":"Car jump starters"},{"@type":"Product","name":"RA Boost RB 12/24 Jump Starter","sku":"RB 12/24","image":"https://ra-boost-site.vercel.app/img/rb1224-clean.webp","description":"10000A peak, 12V and 24V selectable jump starter for trucks, buses, tractors and plant machinery. 2880A max CCA, heavy duty clamps, force start and LED work light.","brand":{"@type":"Brand","name":"RA Boost"},"manufacturer":{"@id":"https://ra-boost-site.vercel.app/#org"},"category":"Car jump starters"}]}</script>
 </head>
 <body>
 
@@ -470,7 +490,7 @@ footer .brand img{width:84px;height:84px}
 
 <section class="meter" aria-label="Key specs">
   <div class="wrap">
-    <div class="mcell"><small>Peak current</small><b>3000<em>A</em></b><div class="segs" data-l="12"></div></div>
+    <div class="mcell"><small>Peak current</small><b>10000<em>A</em></b><div class="segs" data-l="12"></div></div>
     <div class="mcell"><small>Petrol engines</small><b>16<em>L</em></b><div class="segs" data-l="11"></div></div>
     <div class="mcell"><small>Starts per charge</small><b>40–60</b><div class="segs" data-l="9"></div></div>
     <div class="mcell"><small>USB-C PD</small><b>100<em>W</em></b><div class="segs" data-l="8"></div></div>
@@ -522,7 +542,11 @@ footer .brand img{width:84px;height:84px}
     <div class="models" id="models">
       <article class="model reveal">
         <div class="top"><span class="chip">Everyday</span><span class="chip">12V</span></div>
-        <img class="u" src="img/rb-display-74.webp" alt="RA Boost RB-1500 jump starter showing 74% battery" loading="lazy">
+        <div class="gal">
+          <div class="gtrack"><figure><img class="u" src="img/rb-display-74.webp" alt="RA Boost RB-1500 jump starter, front, showing 74% battery" loading="lazy" decoding="async"><figcaption>Front</figcaption></figure><figure><img src="img/rb-upright-plain.webp" alt="RA Boost RB-1500 from the top with its LED work light on" loading="lazy" decoding="async"><figcaption>Top</figcaption></figure><figure><img src="img/rb-light-amber.webp" alt="RA Boost RB-1500 side view with amber LED warning lights" loading="lazy" decoding="async"><figcaption>Side</figcaption></figure><figure><img src="img/rb-inbox.webp" alt="RA Boost box contents: jump starter, smart clamps, carry case, USB-C cables and manual" loading="lazy" decoding="async"><figcaption>In the box</figcaption></figure></div>
+          <button type="button" class="gnav gprev" aria-label="Previous RB-1500 photo">&#8249;</button><button type="button" class="gnav gnext" aria-label="Next RB-1500 photo">&#8250;</button>
+          <div class="gdots"><button type="button" aria-label="RB-1500 photo 1"></button><button type="button" aria-label="RB-1500 photo 2"></button><button type="button" aria-label="RB-1500 photo 3"></button><button type="button" aria-label="RB-1500 photo 4"></button></div>
+        </div>
         <h3>RB-1500</h3>
         <div class="peak"><b>1500A</b><span>Rated peak</span></div>
         <div class="price" data-price="RB-1500" hidden></div>
@@ -531,8 +555,12 @@ footer .brand img{width:84px;height:84px}
         <div class="mbtns"><button type="button" class="btn btn-line info" data-info="RB-1500">Specs &amp; box</button><a href="#contact" class="btn btn-line" data-model="RB-1500">Enquire</a></div>
       </article>
       <article class="model reveal d1">
-        <div class="top"><span class="chip hot">Most power</span><span class="chip">12V</span></div>
-        <img class="u" src="img/rb3000-front.webp" alt="RA Boost RB-3000 jump starter" loading="lazy">
+        <div class="top"><span class="chip hot">Big engines</span><span class="chip">12V</span></div>
+        <div class="gal">
+          <div class="gtrack"><figure><img class="u" src="img/rb3000-front.webp" alt="RA Boost RB-3000 jump starter, front, with smart display" loading="lazy" decoding="async"><figcaption>Front</figcaption></figure><figure><img src="img/rb-ports-cover-plain.webp" alt="RA Boost RB-3000 side view with the rubber port cover closed" loading="lazy" decoding="async"><figcaption>Side</figcaption></figure><figure><img src="img/rb-ports-clip.webp" alt="RA Boost RB-3000 ports: 12V DC out, USB-C PD 100W, QC 3.0 and USB-A" loading="lazy" decoding="async"><figcaption>Ports</figcaption></figure><figure><img src="img/rb-inbox.webp" alt="RA Boost box contents: jump starter, smart clamps, carry case, USB-C cables and manual" loading="lazy" decoding="async"><figcaption>In the box</figcaption></figure></div>
+          <button type="button" class="gnav gprev" aria-label="Previous RB-3000 photo">&#8249;</button><button type="button" class="gnav gnext" aria-label="Next RB-3000 photo">&#8250;</button>
+          <div class="gdots"><button type="button" aria-label="RB-3000 photo 1"></button><button type="button" aria-label="RB-3000 photo 2"></button><button type="button" aria-label="RB-3000 photo 3"></button><button type="button" aria-label="RB-3000 photo 4"></button></div>
+        </div>
         <h3>RB-3000</h3>
         <div class="peak"><b>3000A</b><span>Rated peak</span></div>
         <div class="price" data-price="RB-3000" hidden></div>
@@ -542,12 +570,16 @@ footer .brand img{width:84px;height:84px}
       </article>
       <article class="model orange reveal d2">
         <div class="top"><span class="chip">Fleet &amp; truck</span><span class="chip">12V / 24V</span></div>
-        <img class="u2" src="img/rb1224-clean.webp" alt="RA Boost RB 12/24 heavy duty jump starter with heavy clamps" loading="lazy">
+        <div class="gal">
+          <div class="gtrack"><figure><img class="u2" src="img/rb1224-clean.webp" alt="RA Boost RB 12/24 heavy duty jump starter, front, with heavy clamps" loading="lazy" decoding="async"><figcaption>Front</figcaption></figure><figure><img src="img/rb1224-handle.webp" alt="RA Boost RB 12/24 side view with carry handle and LED work light" loading="lazy" decoding="async"><figcaption>Side</figcaption></figure><figure><img src="img/rb1224-clamps-top.webp" alt="RA Boost RB 12/24 with heavy duty clamps" loading="lazy" decoding="async"><figcaption>Clamps</figcaption></figure><figure class="gbox"><div><span class="label">In the box</span><ul><li>RB 12/24 jump starter</li><li>Heavy duty clamps</li><li>Charger (16.8V DC)</li><li>USB cable</li><li>Tool bag</li><li>User manual</li></ul></div><figcaption>In the box</figcaption></figure></div>
+          <button type="button" class="gnav gprev" aria-label="Previous RB 12/24 photo">&#8249;</button><button type="button" class="gnav gnext" aria-label="Next RB 12/24 photo">&#8250;</button>
+          <div class="gdots"><button type="button" aria-label="RB 12/24 photo 1"></button><button type="button" aria-label="RB 12/24 photo 2"></button><button type="button" aria-label="RB 12/24 photo 3"></button><button type="button" aria-label="RB 12/24 photo 4"></button></div>
+        </div>
         <h3>RB 12/24</h3>
-        <div class="peak"><b>12V+24V</b><span>Voltage select</span></div>
+        <div class="peak"><b>10000A</b><span>Rated peak</span></div>
         <div class="price" data-price="RB 12/24" hidden></div>
-        <div class="mini"><div><b>2</b><small>Voltages</small></div><div><b>4-step</b><small>Charge LEDs</small></div><div><b>Force</b><small>Start</small></div></div>
-        <ul><li>Trucks, buses, tractors and plant machinery</li><li>Switch between 12V and 24V systems</li><li>Carry handle and heavy duty clamps</li></ul>
+        <div class="mini"><div><b>2880A</b><small>Max CCA</small></div><div><b>12+24V</b><small>Systems</small></div><div><b>40–60</b><small>Starts</small></div></div>
+        <ul><li>Trucks, buses, tractors and plant machinery</li><li>Switch between 12V and 24V systems</li><li>Carry handle, heavy duty clamps and LED work light</li></ul>
         <div class="mbtns"><button type="button" class="btn btn-line info" data-info="RB 12/24">Specs &amp; box</button><a href="#contact" class="btn btn-line" data-model="RB 12/24">Enquire</a></div>
       </article>
     </div>
@@ -673,25 +705,30 @@ footer .brand img{width:84px;height:84px}
     <div class="seg spec-switch" id="specSw"><button aria-pressed="false" data-c="0">RB-1500</button><button aria-pressed="true" data-c="1">RB-3000</button><button aria-pressed="false" data-c="2">RB 12/24</button></div>
     <div class="spec-wrap reveal">
       <table id="specT" data-show="1">
-        <thead><tr><th></th><th>RB-1500<span>Everyday</span></th><th>RB-3000<span>Most power</span></th><th>RB 12/24<span>Fleet &amp; truck</span></th></tr></thead>
+        <thead><tr><th></th><th>RB-1500<span>Everyday</span></th><th>RB-3000<span>Big engines</span></th><th>RB 12/24<span>Fleet &amp; truck</span></th></tr></thead>
         <tbody>
           <tr class="grp"><th colspan="4">Starting power</th></tr>
-          <tr><th>Rated peak current</th><td><b>1500A</b></td><td><b>3000A</b></td><td><span class="tbc">Ask us</span></td></tr>
+          <tr><th>Rated peak current</th><td><b>1500A</b></td><td><b>3000A</b></td><td><b>10000A</b></td></tr>
+          <tr><th>Max cranking amps (CCA)</th><td><span class="tbc">Ask us</span></td><td><span class="tbc">Ask us</span></td><td><b>2880A</b> on 12V and 24V</td></tr>
           <tr><th>Petrol engines</th><td><b>Up to 11.0L</b></td><td><b>Up to 16.0L</b></td><td><span class="tbc">Ask us</span></td></tr>
           <tr><th>Diesel engines</th><td><b>Up to 6.6L</b></td><td><b>Up to 12L</b></td><td><span class="tbc">Ask us</span></td></tr>
           <tr id="priceRow" hidden><th>Price</th><td data-pcell="RB-1500"></td><td data-pcell="RB-3000"></td><td data-pcell="RB 12/24"></td></tr>
           <tr><th>Starts per charge</th><td>40–60</td><td>40–60</td><td>40–60</td></tr>
           <tr><th>Battery system</th><td>12V</td><td>12V</td><td><b>12V and 24V</b> (selectable)</td></tr>
           <tr class="grp"><th colspan="4">Display &amp; safety</th></tr>
-          <tr><th>Display</th><td>Battery %, output watts, status lights</td><td>Battery %, output watts, status lights</td><td>4-step charge LEDs, status lights</td></tr>
+          <tr><th>Display</th><td>Battery %, output watts, status lights</td><td>Battery %, output watts, status lights</td><td>4.86" display, 4-step charge LEDs, status lights</td></tr>
           <tr><th>Warnings</th><td>Reverse polarity, short circuit / dead battery, high &amp; low temp, do not start</td><td>Reverse polarity, short circuit / dead battery, high &amp; low temp, do not start</td><td>Reverse polarity, short circuit / dead battery, high &amp; low temp, check voltage</td></tr>
           <tr><th>Force start</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
           <tr class="grp"><th colspan="4">Power bank &amp; light</th></tr>
-          <tr><th>USB-C PD</th><td>100W in / out</td><td>100W in / out</td><td><span class="tbc">Ask us</span></td></tr>
-          <tr><th>Other outputs</th><td>QC 3.0, USB-A 5V 2.4A, 12V 10A DC</td><td>QC 3.0, USB-A 5V 2.4A, 12V 10A DC</td><td><span class="tbc">Ask us</span></td></tr>
-          <tr><th>LED light</th><td>Twin white / amber</td><td>Twin white / amber</td><td>Built-in work light</td></tr>
-          <tr><th>Operating temperature</th><td>-20 to 60°C</td><td>-20 to 60°C</td><td><span class="tbc">Ask us</span></td></tr>
-          <tr><th>In the box</th><td>Carry case, smart clamps, 2 × USB-C cables, manual</td><td>Carry case, smart clamps, 2 × USB-C cables, manual</td><td>Heavy duty clamps</td></tr>
+          <tr><th>USB-C PD</th><td>100W in / out</td><td>100W in / out</td><td>USB-C 15W in (charging only)</td></tr>
+          <tr><th>Other outputs</th><td>QC 3.0, USB-A 5V 2.4A, 12V 10A DC</td><td>QC 3.0, USB-A 5V 2.4A, 12V 10A DC</td><td>USB-A 5V 2.4A (12W)</td></tr>
+          <tr><th>Charging</th><td>USB-C PD 100W</td><td>USB-C PD 100W</td><td>DC charger 16.8V 8A (134W max), or USB-C 15W</td></tr>
+          <tr><th>Full charge time</th><td><span class="tbc">Ask us</span></td><td><span class="tbc">Ask us</span></td><td>3 hours on the DC charger</td></tr>
+          <tr><th>LED light</th><td>Twin white / amber</td><td>Twin white / amber</td><td>LED work light: steady, strobe, SOS</td></tr>
+          <tr><th>Operating temperature</th><td>-20 to 60°C</td><td>-20 to 60°C</td><td>-20 to 60°C</td></tr>
+          <tr><th>Size</th><td><span class="tbc">Ask us</span></td><td><span class="tbc">Ask us</span></td><td>26 × 13.5 × 12 cm</td></tr>
+          <tr><th>Weight</th><td><span class="tbc">Ask us</span></td><td><span class="tbc">Ask us</span></td><td>3.05 kg</td></tr>
+          <tr><th>In the box</th><td>Carry case, smart clamps, 2 × USB-C cables, manual</td><td>Carry case, smart clamps, 2 × USB-C cables, manual</td><td>Heavy duty clamps, charger, USB cable, tool bag, manual</td></tr>
         </tbody>
       </table>
     </div>
@@ -861,7 +898,7 @@ $$("[data-model]").forEach(a=>a.addEventListener("click",()=>{$("#mSel").value=a
 const BOX={
   "RB-1500":[["RB-1500 Jump Starter","With smart display"],["Smart Clamps","Plug in with an EC5 connector"],["RA Boost Carry Case","Hard shell, zip closed"],["2 × USB-C Cables","For charging and power bank use"],["User Manual","Read before first use"]],
   "RB-3000":[["RB-3000 Jump Starter","With smart display"],["Smart Clamps","Plug in with an EC5 connector"],["RA Boost Carry Case","Hard shell, zip closed"],["2 × USB-C Cables","For charging and power bank use"],["User Manual","Read before first use"]],
-  "RB 12/24":[["RB 12/24 Jump Starter","12V / 24V selectable"],["Heavy Duty Clamps","For trucks, buses and plant"]]};
+  "RB 12/24":[["RB 12/24 Jump Starter","12V / 24V selectable"],["Heavy Duty Clamps","For trucks, buses and plant"],["Charger","16.8V DC, up to 8A"],["USB Cable","For USB-C charging"],["Tool Bag","Carry and storage"],["User Manual","Read before first use"]]};
 const pm=$("#pm"),MODELS=["RB-1500","RB-3000","RB 12/24"];
 const esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function openPM(m){
@@ -883,7 +920,14 @@ function openPM(m){
   pm.showModal();pm.querySelector(".pm-card").scrollTop=0;
 }
 $$(".model").forEach((c,i)=>{c.dataset.m=MODELS[i];
-  c.addEventListener("click",e=>{if(e.target.closest("[data-model]"))return;openPM(MODELS[i])})});
+  c.addEventListener("click",e=>{if(e.target.closest("[data-model],.gnav,.gdots"))return;openPM(MODELS[i])})});
+/* photo slider in each range card */
+$$(".gal").forEach(g=>{const t=g.querySelector(".gtrack"),ds=[...g.querySelectorAll(".gdots button")],pv=g.querySelector(".gprev"),nx=g.querySelector(".gnext");
+  const cur=()=>Math.round(t.scrollLeft/t.clientWidth),go=i=>t.scrollTo({left:Math.max(0,Math.min(ds.length-1,i))*t.clientWidth,behavior:"smooth"});
+  const upd=()=>{const i=cur();ds.forEach((d,k)=>d.classList.toggle("on",k===i));pv.disabled=i===0;nx.disabled=i===ds.length-1};
+  t.addEventListener("scroll",()=>requestAnimationFrame(upd),{passive:true});
+  pv.addEventListener("click",()=>go(cur()-1));nx.addEventListener("click",()=>go(cur()+1));
+  ds.forEach((d,k)=>d.addEventListener("click",()=>go(k)));upd()});
 pm.querySelector(".pm-x").addEventListener("click",()=>pm.close());
 pm.addEventListener("click",e=>{if(e.target===pm)pm.close()});
 $("#pmEnq").addEventListener("click",()=>{$("#mSel").value=$("#pmEnq").dataset.m;pm.close()});
