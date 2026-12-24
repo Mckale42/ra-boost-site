@@ -257,12 +257,19 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .rnav .arr:disabled{opacity:.3;cursor:default}
 .rnav .arr svg{width:18px;height:18px}
 .rnav .dots{margin:0}
-.dots.thumbs{gap:.55rem}
-.dots.thumbs button{padding:4px}
-.dots.thumbs i{width:56px;height:56px;border-radius:12px;background:#ffffff0d;border:1.5px solid var(--line2);display:grid;place-items:center;overflow:hidden;opacity:.55;transition:opacity .25s,border-color .25s,box-shadow .25s,transform .25s}
-.dots.thumbs i img{width:88%;height:88%;object-fit:contain;margin:0}
-.dots.thumbs i.on{width:56px;opacity:1;background:#ffffff14;border-color:var(--red);box-shadow:0 0 0 1px var(--red),0 6px 18px #e3202a40;transform:translateY(-2px)}
-.dots.thumbs button.o i.on{border-color:#ff8a00;box-shadow:0 0 0 1px #ff8a00,0 6px 18px #ff8a0040}
+.rnav{display:flex;margin-top:1.4rem}
+.rnav .arr{display:none}
+.dots.thumbs{display:flex;gap:.8rem;align-items:flex-start}
+.dots.thumbs button{padding:0;display:flex;flex-direction:column;align-items:center;gap:.45rem;color:var(--muted)}
+.dots.thumbs i{width:118px;height:80px;border-radius:14px;background:radial-gradient(120% 90% at 50% 35%,#ffffff1c,#ffffff05 70%);border:1.5px solid #ffffff1f;display:grid;place-items:center;overflow:hidden;opacity:.5;filter:saturate(.6);transition:opacity .25s,filter .25s,border-color .25s,box-shadow .25s,transform .25s}
+.dots.thumbs i img{width:100%;height:100%;object-fit:contain;padding:6px;margin:0!important;box-sizing:border-box}
+.dots.thumbs span{font-family:var(--display);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;transition:color .25s}
+.dots.thumbs button:hover i{opacity:.85}
+.dots.thumbs i.on{width:118px;opacity:1;filter:none;border-color:var(--red);box-shadow:0 0 0 1px var(--red),0 10px 26px #e3202a45;transform:translateY(-2px)}
+.dots.thumbs button:has(i.on) span{color:#fff}
+.dots.thumbs button.o i.on{border-color:#ff8a00;box-shadow:0 0 0 1px #ff8a00,0 10px 26px #ff8a0045}
+.model.spot{box-shadow:0 0 0 2px var(--red),0 20px 50px #e3202a30;transition:box-shadow .3s}
+.model.spot.o2{box-shadow:0 0 0 2px #ff8a00,0 20px 50px #ff8a0030}
 
 /* display */
 .disp{background:radial-gradient(70% 60% at 30% 40%,#1a0b0c,#0a0a0b 70%)}
@@ -414,7 +421,8 @@ footer .brand img{width:84px;height:84px}
   .mini{margin-bottom:.9rem}.mini div{padding:.5rem .55rem}.mini b{font-size:1.02rem;white-space:nowrap}.mini small{font-size:.62rem}
   .model ul{font-size:.86rem;margin-bottom:1.1rem;gap:.35rem}
   .dots{display:flex;align-items:center}
-  .rnav{display:flex}
+  .rnav{display:flex;margin-top:.9rem}.rnav .arr{display:grid;flex:none}
+  .dots.thumbs{gap:.5rem}.dots.thumbs i,.dots.thumbs i.on{width:84px;height:58px;border-radius:12px}.dots.thumbs span{font-size:.62rem}
 }
 @media (max-width:640px){
   .nav{height:88px}.brand img{width:74px;height:74px}.brand span{font-size:1.3rem}
@@ -445,6 +453,7 @@ footer .brand img{width:84px;height:84px}
   th,td{padding:.85rem 1rem}
   form{grid-template-columns:1fr}
           }
+@media (max-width:420px){.rnav{gap:.45rem}.rnav .arr{width:38px;height:38px}.dots.thumbs{gap:.4rem}.dots.thumbs i,.dots.thumbs i.on{width:78px;height:54px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ra-boost-site.vercel.app/#org","name":"Reference Audio","url":"https://ra-boost-site.vercel.app/","logo":"https://ra-boost-site.vercel.app/img/ra-logo.webp","email":"sales@referenceaudio.co.za","address":{"@type":"PostalAddress","streetAddress":"29 Golden Drive","addressLocality":"Benoni","addressRegion":"Gauteng","addressCountry":"ZA"}},{"@type":"WebSite","@id":"https://ra-boost-site.vercel.app/#site","url":"https://ra-boost-site.vercel.app/","name":"RA Boost","publisher":{"@id":"https://ra-boost-site.vercel.app/#org"},"inLanguage":"en-ZA"},{"@type":"Product","name":"RA Boost RB-1500 Jump Starter","sku":"RB-1500","image":"https://ra-boost-site.vercel.app/img/rb-display-74.webp","description":"1500A peak jump starter for petrol engines up to 11.0L and diesels up to 6.6L, with a smart display, 100W USB-C PD and LED work lights.","brand":{"@type":"Brand","name":"RA Boost"},"manufacturer":{"@id":"https://ra-boost-site.vercel.app/#org"},"category":"Car jump starters"},{"@type":"Product","name":"RA Boost RB-3000 Jump Starter","sku":"RB-3000","image":"https://ra-boost-site.vercel.app/img/rb3000-front.webp","description":"3000A peak jump starter for petrol engines up to 16.0L and diesels up to 12L, with a smart display, 100W USB-C PD and twin LED work lights.","brand":{"@type":"Brand","name":"RA Boost"},"manufacturer":{"@id":"https://ra-boost-site.vercel.app/#org"},"category":"Car jump starters"},{"@type":"Product","name":"RA Boost RB 12/24 Jump Starter","sku":"RB 12/24","image":"https://ra-boost-site.vercel.app/img/rb1224-clean.webp","description":"10080A peak, 12V and 24V selectable jump starter for trucks, buses, tractors and plant machinery. 2880A max CCA, heavy duty clamps, force start and LED work light.","brand":{"@type":"Brand","name":"RA Boost"},"manufacturer":{"@id":"https://ra-boost-site.vercel.app/#org"},"category":"Car jump starters"}]}</script>
@@ -590,7 +599,7 @@ footer .brand img{width:84px;height:84px}
     </div>
     <div class="rnav" aria-label="Browse models">
       <button class="arr" id="rPrev" aria-label="Previous model" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 6l-6 6 6 6"/></svg></button>
-      <div class="dots thumbs" id="dots"><button aria-label="RB-1500"><i class="on"><img src="img/rb-display-74.webp" alt="" loading="lazy" decoding="async"></i></button><button aria-label="RB-3000"><i><img src="img/rb3000-front.webp" alt="" loading="lazy" decoding="async"></i></button><button aria-label="RB 12/24" class="o"><i><img src="img/rb1224-clean.webp" alt="" loading="lazy" decoding="async"></i></button></div>
+      <div class="dots thumbs" id="dots"><button type="button" aria-label="RB-1500"><i class="on"><img src="img/thumb-rb1500.webp" alt="" width="300" height="200" loading="lazy" decoding="async"></i><span>RB-1500</span></button><button type="button" aria-label="RB-3000"><i><img src="img/thumb-rb3000.webp" alt="" width="300" height="200" loading="lazy" decoding="async"></i><span>RB-3000</span></button><button type="button" aria-label="RB 12/24" class="o"><i><img src="img/thumb-rb1224.webp" alt="" width="300" height="200" loading="lazy" decoding="async"></i><span>RB 12/24</span></button></div>
       <button class="arr" id="rNext" aria-label="Next model"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 6l6 6-6 6"/></svg></button>
     </div>
   </div>
@@ -882,7 +891,11 @@ const setR=i=>{rIdx=i;dots.forEach((d,k)=>d.classList.toggle("on",k===i));rPrev.
 const goR=i=>{const el=cardsR[Math.max(0,Math.min(cardsR.length-1,i))];models.scrollTo({left:el.offsetLeft-(models.clientWidth-el.offsetWidth)/2,behavior:"smooth"})};
 const ioR=new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio>.6)setR(cardsR.indexOf(e.target))}),{root:models,threshold:[.6]});
 cardsR.forEach(c=>ioR.observe(c));
-$$("#dots button").forEach((b,k)=>b.addEventListener("click",()=>goR(k)));
+const isGrid=()=>getComputedStyle(models).display==="grid";
+$$("#dots button").forEach((b,k)=>b.addEventListener("click",()=>{if(!isGrid())return goR(k);setR(k);const c=cardsR[k];
+  cardsR.forEach(x=>x.classList.remove("spot","o2"));c.classList.add("spot");if(k===2)c.classList.add("o2");c.scrollIntoView({behavior:"smooth",block:"center"});
+  clearTimeout(c._t);c._t=setTimeout(()=>c.classList.remove("spot","o2"),1800)}));
+cardsR.forEach((c,k)=>c.addEventListener("mouseenter",()=>{if(isGrid())setR(k)}));
 rPrev.addEventListener("click",()=>goR(rIdx-1));rNext.addEventListener("click",()=>goR(rIdx+1));
 $$("[data-model]").forEach(a=>a.addEventListener("click",()=>{$("#mSel").value=a.dataset.model}));
 /* product pop-up: specs are read from the spec table so they never drift */
