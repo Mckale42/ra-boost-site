@@ -178,6 +178,8 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .mini div{background:#00000059;border:1px solid var(--line);border-radius:12px;padding:.65rem .7rem}
 .mini b{display:block;font-family:var(--display);font-size:1.25rem;line-height:1.1}
 .mini small{font-size:.68rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.mini div{display:flex;flex-direction:column;justify-content:flex-end}
+.mini small.upto{font-size:.58rem;letter-spacing:.08em;color:var(--muted);opacity:.85;margin-bottom:.1rem}
 .model ul{list-style:none;display:grid;gap:.45rem;margin-bottom:1.4rem;color:#cfcbc5;font-size:.92rem}
 .model li{display:flex;gap:.6rem;align-items:flex-start}
 .model li::before{content:"";flex:0 0 7px;height:7px;margin-top:.55rem;background:var(--amber);transform:rotate(45deg)}
@@ -502,7 +504,7 @@ footer .brand img{width:84px;height:84px}
 <section class="meter" aria-label="Key specs">
   <div class="wrap">
     <div class="mcell"><small>Peak current</small><b>10000<em>A</em></b><div class="segs" data-l="12"></div></div>
-    <div class="mcell"><small>Petrol engines</small><b>16<em>L</em></b><div class="segs" data-l="11"></div></div>
+    <div class="mcell"><small>Petrol, up to</small><b>16<em>L</em></b><div class="segs" data-l="11"></div></div>
     <div class="mcell"><small>Starts per charge</small><b>40–60</b><div class="segs" data-l="9"></div></div>
     <div class="mcell"><small>USB-C PD</small><b>100<em>W</em></b><div class="segs" data-l="8"></div></div>
     <div class="mcell"><small>Systems</small><b>12<em>V</em> / 24<em>V</em></b><div class="segs" data-l="12"></div></div>
@@ -562,7 +564,7 @@ footer .brand img{width:84px;height:84px}
         <h3>RB-1500</h3>
         <div class="peak"><b>1500A</b><span>Rated peak</span></div>
         <div class="price" data-price="RB-1500" hidden></div>
-        <div class="mini"><div><b>11.0L</b><small>Petrol</small></div><div><b>6.6L</b><small>Diesel</small></div><div><b>40–60</b><small>Starts</small></div></div>
+        <div class="mini"><div><small class="upto">Up to</small><b>11L</b><small>Petrol</small></div><div><small class="upto">Up to</small><b>6.6L</b><small>Diesel</small></div><div><b>40–60</b><small>Starts</small></div></div>
         <ul><li>Cars, hatchbacks, SUVs and most bakkies</li><li>Smart display with battery % and output watts</li><li>Doubles as a power bank</li></ul>
         <div class="mbtns"><button type="button" class="btn btn-line info" data-info="RB-1500">Specs &amp; box</button><a href="#contact" class="btn btn-line" data-model="RB-1500">Enquire</a></div>
       </article>
@@ -577,7 +579,7 @@ footer .brand img{width:84px;height:84px}
         <h3>RB-3000</h3>
         <div class="peak"><b>3000A</b><span>Rated peak</span></div>
         <div class="price" data-price="RB-3000" hidden></div>
-        <div class="mini"><div><b>16.0L</b><small>Petrol</small></div><div><b>12L</b><small>Diesel</small></div><div><b>40–60</b><small>Starts</small></div></div>
+        <div class="mini"><div><small class="upto">Up to</small><b>16L</b><small>Petrol</small></div><div><small class="upto">Up to</small><b>12L</b><small>Diesel</small></div><div><b>40–60</b><small>Starts</small></div></div>
         <ul><li>Big diesels, V8s, 4x4s and boats</li><li>100W USB-C PD in and out, 12V DC socket</li><li>Twin LED work lights with amber warning mode</li></ul>
         <div class="mbtns"><button type="button" class="btn btn-line info" data-info="RB-3000">Specs &amp; box</button><a href="#contact" class="btn btn-red" data-model="RB-3000">Enquire</a></div>
       </article>
