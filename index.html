@@ -257,6 +257,12 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .rnav .arr:disabled{opacity:.3;cursor:default}
 .rnav .arr svg{width:18px;height:18px}
 .rnav .dots{margin:0}
+.dots.thumbs{gap:.55rem}
+.dots.thumbs button{padding:4px}
+.dots.thumbs i{width:56px;height:56px;border-radius:12px;background:#ffffff0d;border:1.5px solid var(--line2);display:grid;place-items:center;overflow:hidden;opacity:.55;transition:opacity .25s,border-color .25s,box-shadow .25s,transform .25s}
+.dots.thumbs i img{width:88%;height:88%;object-fit:contain;margin:0}
+.dots.thumbs i.on{width:56px;opacity:1;background:#ffffff14;border-color:var(--red);box-shadow:0 0 0 1px var(--red),0 6px 18px #e3202a40;transform:translateY(-2px)}
+.dots.thumbs button.o i.on{border-color:#ff8a00;box-shadow:0 0 0 1px #ff8a00,0 6px 18px #ff8a0040}
 
 /* display */
 .disp{background:radial-gradient(70% 60% at 30% 40%,#1a0b0c,#0a0a0b 70%)}
@@ -584,7 +590,7 @@ footer .brand img{width:84px;height:84px}
     </div>
     <div class="rnav" aria-label="Browse models">
       <button class="arr" id="rPrev" aria-label="Previous model" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 6l-6 6 6 6"/></svg></button>
-      <div class="dots" id="dots"><button aria-label="RB-1500"><i class="on"></i></button><button aria-label="RB-3000"><i></i></button><button aria-label="RB 12/24"><i></i></button></div>
+      <div class="dots thumbs" id="dots"><button aria-label="RB-1500"><i class="on"><img src="img/rb-display-74.webp" alt="" loading="lazy" decoding="async"></i></button><button aria-label="RB-3000"><i><img src="img/rb3000-front.webp" alt="" loading="lazy" decoding="async"></i></button><button aria-label="RB 12/24" class="o"><i><img src="img/rb1224-clean.webp" alt="" loading="lazy" decoding="async"></i></button></div>
       <button class="arr" id="rNext" aria-label="Next model"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 6l6 6-6 6"/></svg></button>
     </div>
   </div>
